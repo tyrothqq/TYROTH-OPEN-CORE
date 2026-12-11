@@ -1,0 +1,7 @@
+https://raw.githubusercontent.com/hagezi/dns-blocklists/46dc770e34c4cba9df63156c8041da7948ed4298/wildcard/light-onlydomains.txt
+GPL-3.0; see LICENSE.txt. Updates are delivered inside the signed application manifest.
+
+https://raw.githubusercontent.com/hagezi/dns-blocklists/46dc770e34c4cba9df63156c8041da7948ed4298/wildcard/tif.mini-onlydomains.txt
+TIF mini raw SHA-256 b4e2bca297d0bd9f98524c66e30bf462d61c0e5c46f4853fb03a64f7ebedd454
+Local advertising rule: doubleclick.net and descendants. Explicit allowlist entries override.
+Final local rule: adservice.google.com and descendants; google.com remains outside this rule.
